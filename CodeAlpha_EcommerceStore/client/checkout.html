@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <title>Parcel | Checkout</title>
+</head>
+<body data-page="checkout">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap">
+      <div class="page-head"><h1>Checkout</h1></div>
+      <div class="two-col">
+        <form id="checkout-form" class="panel" novalidate>
+          <h2 style="margin-bottom:1rem">Delivery details</h2>
+          <div id="form-error" class="form-error" role="alert" hidden></div>
+
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="address">Street address</label>
+            <input type="text" id="address" name="address" autocomplete="street-address" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" autocomplete="address-level2" required>
+            </div>
+            <div class="field">
+              <label for="postalCode">Postal code (optional)</label>
+              <input type="text" id="postalCode" name="postalCode" autocomplete="postal-code">
+            </div>
+          </div>
+
+          <h2 style="margin:1.5rem 0 1rem">Payment</h2>
+          <label class="radio-card">
+            <input type="radio" name="paymentMethod" value="cod" checked>
+            <div><strong>Cash on delivery</strong><span>Pay when your order arrives.</span></div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="paymentMethod" value="card">
+            <div><strong>Card (demo)</strong><span>Demo only. No card details are collected or charged.</span></div>
+          </label>
+
+          <button class="btn btn-block" id="place-order" type="submit" style="margin-top:1rem">Place order</button>
+        </form>
+
+        <aside class="panel summary" id="order-summary" aria-label="Order summary"></aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/checkout.js"></script>
+</body>
+</html>

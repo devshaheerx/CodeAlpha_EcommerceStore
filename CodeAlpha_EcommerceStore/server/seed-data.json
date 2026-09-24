@@ -1,0 +1,602 @@
+[
+  {
+    "name": "iPhone 14 Pro",
+    "description": "Apple's flagship phone with a 48MP camera and Dynamic Island display.",
+    "price": 999,
+    "category": "smartphones",
+    "brand": "Apple",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5pUGhvbmUgMTQgUHJvPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.5,
+    "stock": 0
+  },
+  {
+    "name": "Galaxy S23 Ultra",
+    "description": "Samsung's top-tier phone with an S Pen and 200MP camera.",
+    "price": 899,
+    "category": "smartphones",
+    "brand": "Samsung",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5HYWxheHkgUzIzIFVsdHJhPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.6,
+    "stock": 8
+  },
+  {
+    "name": "Pixel 8",
+    "description": "Google's phone with a clean Android experience and AI photo tools.",
+    "price": 699,
+    "category": "smartphones",
+    "brand": "Google",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QaXhlbCA4PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.8,
+    "stock": 3
+  },
+  {
+    "name": "OnePlus 11",
+    "description": "Fast charging flagship with a smooth 120Hz display.",
+    "price": 649,
+    "category": "smartphones",
+    "brand": "OnePlus",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PbmVQbHVzIDExPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.5,
+    "stock": 3
+  },
+  {
+    "name": "Redmi Note 12",
+    "description": "Budget-friendly phone with a large battery and AMOLED screen.",
+    "price": 249,
+    "category": "smartphones",
+    "brand": "Xiaomi",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SZWRtaSBOb3RlIDEyPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.4,
+    "stock": 0
+  },
+  {
+    "name": "iPhone SE",
+    "description": "Compact iPhone with a familiar design and solid performance.",
+    "price": 429,
+    "category": "smartphones",
+    "brand": "Apple",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMwYjZlNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5pUGhvbmUgU0U8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.5,
+    "stock": 8
+  },
+  {
+    "name": "MacBook Air M2",
+    "description": "Thin and light laptop with all-day battery life.",
+    "price": 1199,
+    "category": "laptops",
+    "brand": "Apple",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NYWNCb29rIEFpciBNMjwvdGV4dD4KPC9zdmc+",
+    "rating": 3.8,
+    "stock": 0
+  },
+  {
+    "name": "Dell XPS 13",
+    "description": "Compact Windows ultrabook with a sharp InfinityEdge display.",
+    "price": 999,
+    "category": "laptops",
+    "brand": "Dell",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EZWxsIFhQUyAxMzwvdGV4dD4KPC9zdmc+",
+    "rating": 4.3,
+    "stock": 25
+  },
+  {
+    "name": "HP Pavilion 15",
+    "description": "Everyday laptop for study, browsing and office work.",
+    "price": 649,
+    "category": "laptops",
+    "brand": "HP",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IUCBQYXZpbGlvbiAxNTwvdGV4dD4KPC9zdmc+",
+    "rating": 3.8,
+    "stock": 12
+  },
+  {
+    "name": "Lenovo ThinkPad X1",
+    "description": "Business laptop known for its keyboard and durability.",
+    "price": 1349,
+    "category": "laptops",
+    "brand": "Lenovo",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZW5vdm8gVGhpbmtQYWQ8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMjUuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5YMTwvdGV4dD4KPC9zdmc+",
+    "rating": 4.7,
+    "stock": 0
+  },
+  {
+    "name": "ASUS ROG Strix",
+    "description": "Gaming laptop with a dedicated graphics card and RGB keyboard.",
+    "price": 1499,
+    "category": "laptops",
+    "brand": "ASUS",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BU1VTIFJPRyBTdHJpeDwvdGV4dD4KPC9zdmc+",
+    "rating": 4.6,
+    "stock": 5
+  },
+  {
+    "name": "Acer Aspire 5",
+    "description": "Affordable laptop for browsing, docs and light multitasking.",
+    "price": 549,
+    "category": "laptops",
+    "brand": "Acer",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjRjNmYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BY2VyIEFzcGlyZSA1PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.5,
+    "stock": 20
+  },
+  {
+    "name": "Classic Chronograph",
+    "description": "Stainless steel watch with a leather strap and chronograph dial.",
+    "price": 189,
+    "category": "mens-watches",
+    "brand": "Fossil",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DbGFzc2ljPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q2hyb25vZ3JhcGg8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.9,
+    "stock": 8
+  },
+  {
+    "name": "Diver Automatic",
+    "description": "Water-resistant automatic watch built for daily wear.",
+    "price": 249,
+    "category": "mens-watches",
+    "brand": "Seiko",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EaXZlciBBdXRvbWF0aWM8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.9,
+    "stock": 20
+  },
+  {
+    "name": "Minimalist Steel",
+    "description": "Slim steel watch with a clean, understated face.",
+    "price": 129,
+    "category": "mens-watches",
+    "brand": "Daniel Wellington",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pbWFsaXN0IFN0ZWVsPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.7,
+    "stock": 25
+  },
+  {
+    "name": "Sport GMT",
+    "description": "Dual time-zone sports watch with a rotating bezel.",
+    "price": 299,
+    "category": "mens-watches",
+    "brand": "Casio",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcG9ydCBHTVQ8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.6,
+    "stock": 20
+  },
+  {
+    "name": "Leather Field Watch",
+    "description": "Rugged field-style watch with a canvas strap.",
+    "price": 99,
+    "category": "mens-watches",
+    "brand": "Timex",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWF0aGVyIEZpZWxkPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+V2F0Y2g8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.4,
+    "stock": 0
+  },
+  {
+    "name": "Titanium Pilot",
+    "description": "Lightweight titanium watch inspired by aviation dials.",
+    "price": 219,
+    "category": "mens-watches",
+    "brand": "Citizen",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM0YTQwMzIiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5UaXRhbml1bSBQaWxvdDwvdGV4dD4KPC9zdmc+",
+    "rating": 4.6,
+    "stock": 3
+  },
+  {
+    "name": "Rose Gold Bangle",
+    "description": "Slim bangle-style watch with a rose gold finish.",
+    "price": 159,
+    "category": "womens-watches",
+    "brand": "Michael Kors",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Sb3NlIEdvbGQgQmFuZ2xlPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 5.0,
+    "stock": 25
+  },
+  {
+    "name": "Pearl Dial Classic",
+    "description": "Elegant watch with a mother-of-pearl dial.",
+    "price": 179,
+    "category": "womens-watches",
+    "brand": "Fossil",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QZWFybCBEaWFsPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q2xhc3NpYzwvdGV4dD4KPC9zdmc+",
+    "rating": 3.6,
+    "stock": 12
+  },
+  {
+    "name": "Minimal Mesh Strap",
+    "description": "Modern watch with a soft mesh metal strap.",
+    "price": 139,
+    "category": "womens-watches",
+    "brand": "Skagen",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pbWFsIE1lc2g8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMjUuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TdHJhcDwvdGV4dD4KPC9zdmc+",
+    "rating": 4.7,
+    "stock": 20
+  },
+  {
+    "name": "Crystal Bezel",
+    "description": "Watch with a crystal-accented bezel for evening wear.",
+    "price": 199,
+    "category": "womens-watches",
+    "brand": "Anne Klein",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DcnlzdGFsIEJlemVsPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.4,
+    "stock": 3
+  },
+  {
+    "name": "Everyday Leather",
+    "description": "Comfortable leather-strap watch for daily use.",
+    "price": 89,
+    "category": "womens-watches",
+    "brand": "Timex",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5FdmVyeWRheSBMZWF0aGVyPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.6,
+    "stock": 8
+  },
+  {
+    "name": "Rose Gold Chrono",
+    "description": "Chronograph watch with a warm rose gold tone.",
+    "price": 229,
+    "category": "womens-watches",
+    "brand": "Michael Kors",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM3YTRhNWMiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Sb3NlIEdvbGQgQ2hyb25vPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.7,
+    "stock": 3
+  },
+  {
+    "name": "Aviator Classic",
+    "description": "Timeless aviator sunglasses with UV protection.",
+    "price": 79,
+    "category": "sunglasses",
+    "brand": "Ray-Ban",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BdmlhdG9yIENsYXNzaWM8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.8,
+    "stock": 3
+  },
+  {
+    "name": "Wayfarer Original",
+    "description": "Iconic square-frame sunglasses in matte black.",
+    "price": 89,
+    "category": "sunglasses",
+    "brand": "Ray-Ban",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XYXlmYXJlcjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIyNS41IiBmb250LWZhbWlseT0iRE0gU2FucywgU2Vnb2UgVUksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk9yaWdpbmFsPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.1,
+    "stock": 30
+  },
+  {
+    "name": "Round Retro",
+    "description": "Vintage-inspired round-frame sunglasses.",
+    "price": 59,
+    "category": "sunglasses",
+    "brand": "Oakley",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Sb3VuZCBSZXRybzwvdGV4dD4KPC9zdmc+",
+    "rating": 4.5,
+    "stock": 20
+  },
+  {
+    "name": "Sport Wrap",
+    "description": "Lightweight wraparound sunglasses for outdoor activity.",
+    "price": 69,
+    "category": "sunglasses",
+    "brand": "Oakley",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TcG9ydCBXcmFwPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.7,
+    "stock": 20
+  },
+  {
+    "name": "Oversized Cat Eye",
+    "description": "Bold cat-eye frame with gradient lenses.",
+    "price": 49,
+    "category": "sunglasses",
+    "brand": "Prada",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PdmVyc2l6ZWQgQ2F0PC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RXllPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.8,
+    "stock": 12
+  },
+  {
+    "name": "Polarized Square",
+    "description": "Polarized lenses that cut glare on sunny days.",
+    "price": 65,
+    "category": "sunglasses",
+    "brand": "Persol",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzYTNhM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Qb2xhcml6ZWQgU3F1YXJlPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.6,
+    "stock": 3
+  },
+  {
+    "name": "Oak Dining Table",
+    "description": "Solid oak dining table that seats six.",
+    "price": 549,
+    "category": "furniture",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PYWsgRGluaW5nIFRhYmxlPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.4,
+    "stock": 5
+  },
+  {
+    "name": "Ergonomic Office Chair",
+    "description": "Adjustable mesh-back chair for long work sessions.",
+    "price": 219,
+    "category": "furniture",
+    "brand": "Herman Miller",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Fcmdvbm9taWMgT2ZmaWNlPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q2hhaXI8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.3,
+    "stock": 8
+  },
+  {
+    "name": "3-Seater Sofa",
+    "description": "Comfortable fabric sofa for the living room.",
+    "price": 699,
+    "category": "furniture",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zLVNlYXRlciBTb2ZhPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.7,
+    "stock": 25
+  },
+  {
+    "name": "Bookshelf Unit",
+    "description": "Five-tier wooden bookshelf with a modern finish.",
+    "price": 129,
+    "category": "furniture",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Cb29rc2hlbGYgVW5pdDwvdGV4dD4KPC9zdmc+",
+    "rating": 3.9,
+    "stock": 8
+  },
+  {
+    "name": "Bed Frame Queen",
+    "description": "Sturdy queen-size bed frame with a headboard.",
+    "price": 399,
+    "category": "furniture",
+    "brand": "Wayfair",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CZWQgRnJhbWUgUXVlZW48L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.5,
+    "stock": 0
+  },
+  {
+    "name": "Coffee Table",
+    "description": "Round wooden coffee table with a natural finish.",
+    "price": 149,
+    "category": "furniture",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM2YjRmM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWUgVGFibGU8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.8,
+    "stock": 0
+  },
+  {
+    "name": "Ceramic Vase Set",
+    "description": "Set of three minimalist ceramic vases.",
+    "price": 39,
+    "category": "home-decoration",
+    "brand": "H&M Home",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DZXJhbWljIFZhc2UgU2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.7,
+    "stock": 25
+  },
+  {
+    "name": "Wall Art Canvas",
+    "description": "Abstract canvas print for living room walls.",
+    "price": 45,
+    "category": "home-decoration",
+    "brand": "Society6",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5XYWxsIEFydCBDYW52YXM8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.9,
+    "stock": 8
+  },
+  {
+    "name": "Table Lamp",
+    "description": "Warm-glow ceramic table lamp with a linen shade.",
+    "price": 55,
+    "category": "home-decoration",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5UYWJsZSBMYW1wPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.9,
+    "stock": 20
+  },
+  {
+    "name": "Decorative Mirror",
+    "description": "Round wall mirror with a wooden frame.",
+    "price": 65,
+    "category": "home-decoration",
+    "brand": "West Elm",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EZWNvcmF0aXZlPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TWlycm9yPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.8,
+    "stock": 30
+  },
+  {
+    "name": "Scented Candle Trio",
+    "description": "Three hand-poured soy candles in seasonal scents.",
+    "price": 29,
+    "category": "home-decoration",
+    "brand": "Yankee Candle",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2VudGVkIENhbmRsZTwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIyNS41IiBmb250LWZhbWlseT0iRE0gU2FucywgU2Vnb2UgVUksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRyaW88L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.1,
+    "stock": 30
+  },
+  {
+    "name": "Woven Throw Blanket",
+    "description": "Soft cotton throw blanket for the sofa or bed.",
+    "price": 35,
+    "category": "home-decoration",
+    "brand": "IKEA",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM4YTZkM2YiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Xb3ZlbiBUaHJvdzwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIyNS41IiBmb250LWZhbWlseT0iRE0gU2FucywgU2Vnb2UgVUksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJsYW5rZXQ8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.7,
+    "stock": 5
+  },
+  {
+    "name": "Non-Stick Pan Set",
+    "description": "Three-piece non-stick frying pan set.",
+    "price": 59,
+    "category": "kitchen-accessories",
+    "brand": "Tefal",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ob24tU3RpY2sgUGFuPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.9,
+    "stock": 12
+  },
+  {
+    "name": "Stainless Steel Knife Set",
+    "description": "Six-piece kitchen knife set with a block.",
+    "price": 79,
+    "category": "kitchen-accessories",
+    "brand": "Wusthof",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TdGFpbmxlc3MgU3RlZWw8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMjUuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbmlmZSBTZXQ8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.6,
+    "stock": 25
+  },
+  {
+    "name": "Electric Kettle",
+    "description": "1.7L fast-boil electric kettle with auto shut-off.",
+    "price": 39,
+    "category": "kitchen-accessories",
+    "brand": "Philips",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5FbGVjdHJpYyBLZXR0bGU8L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 4.8,
+    "stock": 25
+  },
+  {
+    "name": "Glass Storage Set",
+    "description": "Ten-piece airtight glass food storage containers.",
+    "price": 45,
+    "category": "kitchen-accessories",
+    "brand": "Pyrex",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5HbGFzcyBTdG9yYWdlPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.0,
+    "stock": 5
+  },
+  {
+    "name": "Coffee Grinder",
+    "description": "Electric burr grinder for fresh coffee every morning.",
+    "price": 49,
+    "category": "kitchen-accessories",
+    "brand": "Cuisinart",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWUgR3JpbmRlcjwvdGV4dD4KPC9zdmc+",
+    "rating": 4.3,
+    "stock": 3
+  },
+  {
+    "name": "Cutting Board Set",
+    "description": "Three-piece bamboo cutting board set.",
+    "price": 25,
+    "category": "kitchen-accessories",
+    "brand": "OXO",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNiNzQ5MWYiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DdXR0aW5nIEJvYXJkPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.6,
+    "stock": 3
+  },
+  {
+    "name": "Vitamin C Serum",
+    "description": "Brightening facial serum with vitamin C.",
+    "price": 24,
+    "category": "beauty",
+    "brand": "The Ordinary",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5WaXRhbWluIEMgU2VydW08L3RleHQ+Cjwvc3ZnPg==",
+    "rating": 3.7,
+    "stock": 5
+  },
+  {
+    "name": "Matte Lipstick Set",
+    "description": "Set of four long-lasting matte lipsticks.",
+    "price": 32,
+    "category": "beauty",
+    "brand": "MAC",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NYXR0ZSBMaXBzdGljazwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIyNS41IiBmb250LWZhbWlseT0iRE0gU2FucywgU2Vnb2UgVUksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNldDwvdGV4dD4KPC9zdmc+",
+    "rating": 4.7,
+    "stock": 25
+  },
+  {
+    "name": "Hydrating Face Cream",
+    "description": "Daily moisturizer for normal to dry skin.",
+    "price": 28,
+    "category": "beauty",
+    "brand": "CeraVe",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IeWRyYXRpbmcgRmFjZTwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIyNS41IiBmb250LWZhbWlseT0iRE0gU2FucywgU2Vnb2UgVUksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNyZWFtPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.4,
+    "stock": 25
+  },
+  {
+    "name": "Makeup Brush Set",
+    "description": "Twelve-piece professional makeup brush set.",
+    "price": 22,
+    "category": "beauty",
+    "brand": "Real Techniques",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NYWtldXAgQnJ1c2ggU2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.1,
+    "stock": 30
+  },
+  {
+    "name": "SPF 50 Sunscreen",
+    "description": "Lightweight, non-greasy broad-spectrum sunscreen.",
+    "price": 18,
+    "category": "beauty",
+    "brand": "La Roche-Posay",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TUEYgNTAgU3Vuc2NyZWVuPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.3,
+    "stock": 0
+  },
+  {
+    "name": "Perfume 100ml",
+    "description": "Long-lasting eau de parfum with a floral scent.",
+    "price": 65,
+    "category": "beauty",
+    "brand": "Dior",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiM5YzRmNmUiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QZXJmdW1lIDEwMG1sPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.5,
+    "stock": 3
+  },
+  {
+    "name": "Yoga Mat",
+    "description": "Non-slip 6mm yoga mat with a carry strap.",
+    "price": 29,
+    "category": "sports-accessories",
+    "brand": "Nike",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Zb2dhIE1hdDwvdGV4dD4KPC9zdmc+",
+    "rating": 4.5,
+    "stock": 12
+  },
+  {
+    "name": "Resistance Bands Set",
+    "description": "Five-level resistance bands for home workouts.",
+    "price": 19,
+    "category": "sports-accessories",
+    "brand": "Fit Simplify",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SZXNpc3RhbmNlIEJhbmRzPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2V0PC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 4.7,
+    "stock": 20
+  },
+  {
+    "name": "Adjustable Dumbbells",
+    "description": "Pair of dumbbells adjustable from 5 to 25 lbs.",
+    "price": 149,
+    "category": "sports-accessories",
+    "brand": "Bowflex",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BZGp1c3RhYmxlPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RHVtYmJlbGxzPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.7,
+    "stock": 25
+  },
+  {
+    "name": "Running Water Bottle",
+    "description": "Insulated 750ml bottle that keeps drinks cold for 24h.",
+    "price": 22,
+    "category": "sports-accessories",
+    "brand": "Hydro Flask",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIxOTEuNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SdW5uaW5nIFdhdGVyPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjI1LjUiIGZvbnQtZmFtaWx5PSJETSBTYW5zLCBTZWdvZSBVSSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qm90dGxlPC90ZXh0Pgo8L3N2Zz4=",
+    "rating": 3.7,
+    "stock": 0
+  },
+  {
+    "name": "Foam Roller",
+    "description": "High-density foam roller for muscle recovery.",
+    "price": 25,
+    "category": "sports-accessories",
+    "brand": "TriggerPoint",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Gb2FtIFJvbGxlcjwvdGV4dD4KPC9zdmc+",
+    "rating": 4.9,
+    "stock": 12
+  },
+  {
+    "name": "Gym Duffel Bag",
+    "description": "Durable duffel bag with a separate shoe compartment.",
+    "price": 39,
+    "category": "sports-accessories",
+    "brand": "Nike",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj4KPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyZjZiM2EiLz4KPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTMwIiByPSI0NiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjE0Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMjUiLz4KPHRleHQgeD0iMjAwIiB5PSIyMDguNSIgZm9udC1mYW1pbHk9IkRNIFNhbnMsIFNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5HeW0gRHVmZmVsIEJhZzwvdGV4dD4KPC9zdmc+",
+    "rating": 5.0,
+    "stock": 5
+  }
+]
