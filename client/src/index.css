@@ -1,0 +1,73 @@
+/* Tailwind only scans the client folder for class names */
+@import "tailwindcss" source("../");
+
+@theme {
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+
+  --color-paper: #f5f6f4;
+  --color-surface: #ffffff;
+  --color-ink: #17202a;
+  --color-muted: #5b6770;
+  --color-line: #dce1de;
+  --color-edge: #b9c2be;
+  --color-teal: #0b6e6e;
+  --color-teal-dark: #085656;
+  --color-teal-tint: #e3f0ef;
+  --color-amber: #b7791f;
+  --color-amber-tint: #fbf1dc;
+  --color-red: #b42318;
+  --color-red-tint: #fdeceb;
+  --color-green: #1a7f45;
+  --color-green-tint: #e4f4ea;
+
+  --animate-shimmer: shimmer 1.4s infinite;
+  @keyframes shimmer {
+    to { background-position: -200% 0; }
+  }
+}
+
+/* The centred page column */
+@utility wrap {
+  width: min(100% - 2.5rem, 1180px);
+  margin-inline: auto;
+  @media (width < 40rem) {
+    width: min(100% - 1.5rem, 1180px);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-body leading-[1.55] text-ink;
+  }
+  h1, h2, h3 {
+    @apply font-display leading-[1.15] tracking-[-0.01em];
+  }
+  h1 { @apply text-[clamp(1.9rem,4vw,2.6rem)] font-bold; }
+  h2 { @apply text-2xl font-bold; }
+  h3 { @apply text-[1.05rem] font-semibold; }
+  a { @apply text-teal; }
+  :focus-visible { @apply rounded outline-3 outline-offset-2 outline-teal; }
+}
+
+/* Small building blocks that many pages share */
+@layer components {
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border border-teal bg-teal px-5 py-2.5 font-semibold text-white no-underline transition-colors hover:bg-teal-dark motion-reduce:transition-none disabled:cursor-not-allowed disabled:border-line disabled:bg-line disabled:text-muted;
+  }
+  .btn-small {
+    @apply px-3.5 py-2 text-[0.92rem];
+  }
+  .input {
+    @apply w-full rounded-md border border-edge bg-surface px-3 py-2.5 text-ink;
+  }
+  .label {
+    @apply mb-1 block text-[0.92rem] font-medium;
+  }
+  .panel {
+    @apply rounded-xl border border-line bg-surface p-5;
+  }
+  .skeleton {
+    @apply animate-shimmer rounded-xl bg-[linear-gradient(90deg,#eceeec_25%,#f6f7f6_50%,#eceeec_75%)] bg-size-[200%_100%] motion-reduce:animate-none;
+  }
+}

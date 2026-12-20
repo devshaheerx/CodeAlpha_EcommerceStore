@@ -11,8 +11,15 @@ app.use('/api/products', require('./routes/products'));
 app.use('/api/orders', require('./routes/orders'));
 app.use('/api', (req, res) => res.status(404).json({ message: 'Route not found' }));
 
-// Frontend (plain HTML/CSS/JS) is served by the same Express app
-app.use(express.static(path.join(__dirname, '..', 'client')));
+// After "npm run build", Express also serves the React app. Page addresses such as /cart
+// exist only in React Router, so they all get index.html.
+const dist = path.join(__dirname, '..', 'client', 'dist');
+app.use(express.static(dist));
+app.get('*', (req, res) => {
+  res.sendFile(path.join(dist, 'index.html'), (err) => {
+    if (err && !res.headersSent) res.status(404).send('Run "npm run build" first, or open http://localhost:5173 while developing.');
+  });
+});
 
 // Central error handler
 // eslint-disable-next-line no-unused-vars

@@ -1,46 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
-  <title>Parcel | Shop</title>
-</head>
-<body data-page="shop">
-  <header id="site-header"></header>
-  <main>
-    <div class="wrap">
-      <section class="intro">
-        <h1>Everyday goods, delivered</h1>
-        <p>Phones, watches, furniture, kitchen and beauty picks. Free shipping on orders over $100.</p>
-      </section>
-
-      <div class="toolbar">
-        <div class="search">
-          <label class="sr-only" for="search">Search products</label>
-          <input type="text" id="search" placeholder="Search by name or brand" autocomplete="off">
-        </div>
-        <div class="sort">
-          <label class="sr-only" for="sort">Sort products</label>
-          <select id="sort">
-            <option value="featured">Sort: Featured</option>
-            <option value="price_asc">Price: low to high</option>
-            <option value="price_desc">Price: high to low</option>
-            <option value="rating">Top rated</option>
-          </select>
-        </div>
-      </div>
-      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
-
-      <p class="result-count" id="result-count" aria-live="polite"></p>
-      <div class="grid" id="grid"></div>
-    </div>
-  </main>
-  <footer id="site-footer"></footer>
-  <script src="/js/common.js"></script>
-  <script src="/js/home.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Parcel is a demo online store with search, a cart, accounts and order history." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e6e'/%3E%3Cpath d='M11 25V8h6.5a5.5 5.5 0 0 1 0 11H11' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root" class="flex min-h-screen flex-col"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
