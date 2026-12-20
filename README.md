@@ -1,109 +1,216 @@
-# CodeAlpha Task 1: Simple E-commerce Store
+# Parcel: MERN E-commerce Store
 
-A full stack **MERN** online store built for the **CodeAlpha Full Stack Development Internship**.
-The store is called **Parcel**. Shoppers can browse products, open a product page, fill a cart, register or log in, and place an order.
+A full-stack online store built with **MongoDB, Express, React and Node.js** for the **CodeAlpha Full Stack Development Internship** (Task 1).
+
+Shoppers can browse and search products, open a product page, fill a cart, create an account, check out and see their order history. The React frontend and the Express API run together as one project on Vercel.
+
+**[Live demo](https://code-alpha-ecommerce-store-iota.vercel.app/)**
+
+> This is a demo store. No real payments are taken, and "Card (demo)" collects no card details.
 
 ## Features
 
-| Requirement from the task | What is built |
-| --- | --- |
-| Product listings | Grid of products with search, category filter and sorting |
-| Product details page | Image, price, rating, description, stock status, quantity picker |
-| Shopping cart | Add, change quantity, remove; kept in the browser so it survives a refresh |
-| Order processing | Server checks stock, calculates prices, saves the order, reduces stock |
-| User registration / login | Passwords hashed with bcrypt, sessions use JWT tokens |
-| Database for products, users, orders | MongoDB with three collections: `products`, `users`, `orders` |
+### Shopping
+- **Product catalogue:** 60 products across 10 categories, each with a photo, price, rating and stock level
+- **Search:** finds products by name, brand or description, and waits until you stop typing
+- **Category filters and sorting:** featured, price low to high, price high to low, or top rated
+- **Shareable filters:** the search, category and sort are kept in the address, so a filtered page can be refreshed or shared
+- **Product page:** full details, stock status and a quantity picker limited by the stock available
+- **Stock labels:** "Only 3 left" and "Out of stock", with sold-out items that can't be added to the cart
 
-Extra touches: order history page, free shipping over $100, out-of-stock handling, responsive layout.
+### Cart and checkout
+- **Shopping cart:** change quantities or remove items, and the cart is kept after a refresh
+- **Cart stays in step across tabs:** a change in one tab shows up in the others
+- **Shipping:** free on orders over $100, otherwise a flat $5
+- **Checkout:** delivery details with clear error messages, and a choice of cash on delivery or demo card
+- **Order history:** each order shows its number, date, items, total, delivery address and status
+
+### Accounts
+- **Register and log in:** passwords are hashed with bcrypt, and sessions use JWT tokens
+- **Protected pages:** checkout and order history need an account, and logging in brings you back to the page you wanted
+- **Expired sessions:** if a token is no longer valid, the shopper is sent to log in again
+
+### Quality
+- **Responsive:** tested from 320px phones to 1920px screens
+- **Accessible:** labelled form fields, keyboard focus styles, live updates for screen readers, and reduced-motion support
+- **Loading and error states:** placeholders while data loads, a "Try again" button when the server can't be reached, and a 404 page
 
 ## Tech stack
 
-- **Frontend:** React, React Router, Vite and Tailwind CSS v4
-- **Backend:** Node.js and Express.js
-- **Database:** MongoDB with Mongoose
-- **Auth:** JSON Web Tokens (`jsonwebtoken`) and `bcryptjs`
+| Layer | Technology |
+| --- | --- |
+| Frontend | React 19, React Router, Vite |
+| Styling | Tailwind CSS v4 |
+| Backend | Node.js, Express.js (REST API) |
+| Database | MongoDB Atlas with Mongoose |
+| Authentication | JSON Web Tokens (`jsonwebtoken`), `bcryptjs` |
+| Hosting | Vercel (React app and Express API in one project) |
+
+## How it works
+
+1. **Browsing.** The shop page calls `GET /api/products` with the current search, category and sort. Express builds a MongoDB query, and React renders a card for each product.
+2. **Shared state.** React Context holds the login session, the cart and the toast messages, so every page can use them without passing props down.
+3. **Cart.** The cart is saved in the browser's `localStorage`. The header badge updates as soon as it changes.
+4. **Login.** The server checks the password against its bcrypt hash and returns a JWT. React sends it as `Authorization: Bearer <token>` on protected requests, and Express middleware checks it.
+5. **Placing an order.** The browser sends only product IDs and quantities. The server:
+   - loads the real prices from MongoDB, so prices can't be changed in the browser
+   - reduces stock with a conditional update, so the last item can't be sold twice
+   - works out shipping and the total
+   - saves the order, and puts the stock back if anything fails halfway
+6. **Deployment.** On Vercel, the built React files are served from a CDN, and every `/api` request runs the same Express app as a serverless function. It reuses one database connection between requests.
+
+## Security
+
+- Passwords are hashed with bcrypt and never sent back to the browser
+- Prices and totals are always calculated on the server
+- Shoppers can only see their own orders
+- Request values are type-checked to block NoSQL injection, and search text is escaped before it is used in a regular expression
+- React escapes all data before showing it, which prevents script injection
+- After logging in, the app only redirects to pages on this site, never to another website
+- Secrets are kept in environment variables and are not stored in the repository
+
+## API endpoints
+
+| Method | Endpoint | Login needed | Purpose |
+| --- | --- | --- | --- |
+| POST | `/api/auth/register` | No | Create an account |
+| POST | `/api/auth/login` | No | Log in and get a token |
+| GET | `/api/auth/me` | Yes | Get the logged-in user |
+| GET | `/api/products` | No | List products. Optional: `?search=`, `?category=`, `?sort=` |
+| GET | `/api/products/categories` | No | List categories |
+| GET | `/api/products/:id` | No | Get one product |
+| POST | `/api/orders` | Yes | Place an order |
+| GET | `/api/orders/mine` | Yes | List my orders |
+| GET | `/api/orders/:id` | Yes | Get one of my orders |
+
+`sort` can be `featured`, `price_asc`, `price_desc` or `rating`.
+
+## Database
+
+MongoDB has three collections:
+
+| Collection | What it stores |
+| --- | --- |
+| `products` | Name, description, price, category, brand, image, rating and stock |
+| `users` | Name, email and hashed password |
+| `orders` | The user, a copy of each item at the time of purchase, the delivery address, payment method, prices and status |
+
+Each order keeps its own copy of the product name, price and image, so old orders stay correct if a product changes later.
 
 ## Project structure
 
 ```
 CodeAlpha_EcommerceStore/
-├── api/index.js          Entry point on Vercel (runs the same Express app)
-├── client/               React app
+├── api/
+│   └── index.js            Vercel entry point: runs the Express app as a serverless function
+├── client/                 React app
 │   ├── index.html
 │   └── src/
-│       ├── main.jsx      Entry point
-│       ├── index.css     Tailwind theme: colours, fonts and shared button and form styles
-│       ├── App.jsx       Routes and page layout
-│       ├── pages/        Shop, ProductPage, Cart, Checkout, AuthPage, Orders, NotFound
-│       ├── components/   Header, ProductCard, QtyPicker, Field, RequireLogin and others
-│       ├── context/      Login, cart and toast messages, shared by every page
-│       └── lib/          API requests, formatting, browser storage
+│       ├── main.jsx        Entry point: router and context providers
+│       ├── App.jsx         Routes and page layout
+│       ├── index.css       Tailwind theme: colours, fonts, shared button and form styles
+│       ├── pages/          Shop, ProductPage, Cart, Checkout, AuthPage, Orders, NotFound
+│       ├── components/     Header, Footer, ProductCard, QtyPicker, Field, RequireLogin and more
+│       ├── context/        AuthContext, CartContext, ToastContext
+│       └── lib/            API requests, formatting, browser storage
 ├── server/
-│   ├── app.js            Express app: routes, built React files, error handler
-│   ├── server.js         Connects to MongoDB and starts the server
-│   ├── seed.js           Loads starter products into the database
-│   ├── models/           User, Product, Order
-│   ├── routes/           auth, products, orders
+│   ├── app.js              Express app: routes, React files and error handler
+│   ├── server.js           Starts the server locally
+│   ├── seed.js             Loads products into the database
+│   ├── seed-data.json      Backup product list, used if DummyJSON can't be reached
+│   ├── config/db.js        MongoDB connection, reused between requests
+│   ├── models/             User, Product, Order
+│   ├── routes/             auth, products, orders
 │   ├── middleware/auth.js  Checks the JWT on protected routes
-│   └── utils/
-├── vite.config.mjs       React build settings
-└── vercel.json           Vercel settings
+│   └── utils/              Async error handling and input helpers
+├── .env.example
+├── vite.config.mjs
+├── vercel.json
+└── package.json
 ```
 
-## Run it locally
+## Getting started
 
-You need **Node.js 22.22 or newer** and **MongoDB** (installed locally, or a free MongoDB Atlas cluster).
+### What you need
+
+- [Node.js](https://nodejs.org/) 22.22 or newer
+- A free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster, or MongoDB installed on your computer
+
+### 1. Clone and install
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/devshaheerx/CodeAlpha_EcommerceStore.git
+cd CodeAlpha_EcommerceStore
 npm install
+```
 
-# 2. Create your settings file
-cp .env.example .env        # on Windows: copy .env.example .env
-# then open .env and set JWT_SECRET to any long random text.
-# If you use MongoDB Atlas, also paste your connection string into MONGO_URI.
+### 2. Create your `.env` file
 
-# 3. Add starter products (needs internet; run once)
+```bash
+cp .env.example .env
+```
+
+On Windows Command Prompt, use `copy .env.example .env`. Then fill it in:
+
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=a_long_random_string
+```
+
+| Variable | What it is |
+| --- | --- |
+| `PORT` | Port for the Express server while developing |
+| `MONGO_URI` | Your MongoDB connection string. Put the database name before the `?`, for example `...mongodb.net/codealpha_store?retryWrites=true` |
+| `JWT_SECRET` | Any long random text, used to sign login tokens |
+
+To make a random secret:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+### 3. Add the products
+
+```bash
 npm run seed
+```
 
-# 4. Start the store
+This downloads 60 products from the free [DummyJSON](https://dummyjson.com) API and saves them in your database. If DummyJSON can't be reached, it uses the backup list in `server/seed-data.json`, which shows simple placeholder images instead of photos.
+
+Running it again replaces all products and resets their stock.
+
+### 4. Start the app
+
+```bash
 npm run dev
 ```
 
-Open **http://localhost:5173**. This runs React on port 5173 and Express on port 5000.
+Open http://localhost:5173. This starts React on port 5173 and Express on port 5000 together.
 
-To run the finished version the way a live server would, use `npm run build` and then `npm start`, and open http://localhost:5000.
+### Scripts
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts React and Express together for development |
+| `npm run build` | Builds the React app into `client/dist` |
+| `npm start` | Runs Express, which also serves the built React app, on http://localhost:5000 |
+| `npm run seed` | Loads the products into MongoDB |
 
 ## Deploy on Vercel
 
-1. Create a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster and a database user. Under **Network Access**, allow `0.0.0.0/0`, because Vercel has no fixed IP address.
-2. Put the Atlas connection string in your local `.env` as `MONGO_URI`, then run `npm run seed` once to add the products.
-3. Import the repository in Vercel and add two environment variables: `MONGO_URI` and `JWT_SECRET`.
-4. Deploy. `vercel.json` already has the build settings.
+1. In MongoDB Atlas, open **Network Access** and allow `0.0.0.0/0`. Vercel has no fixed IP address, so your strong database password is what protects the database.
+2. Run `npm run seed` once with your Atlas `MONGO_URI`, so the live database has products.
+3. In Vercel, import the repository and set **Application Preset** to **Other**. The build settings come from `vercel.json`.
+4. Add two environment variables: `MONGO_URI` and `JWT_SECRET`.
+5. Click **Deploy**.
 
-## API endpoints
+## Author
 
-| Method | Endpoint | Auth | Purpose |
-| --- | --- | --- | --- |
-| POST | `/api/auth/register` | No | Create an account |
-| POST | `/api/auth/login` | No | Log in and get a token |
-| GET | `/api/auth/me` | Yes | Current user |
-| GET | `/api/products` | No | List products (`?search=`, `?category=`, `?sort=`) |
-| GET | `/api/products/categories` | No | List categories |
-| GET | `/api/products/:id` | No | Single product |
-| POST | `/api/orders` | Yes | Place an order |
-| GET | `/api/orders/mine` | Yes | My orders |
-| GET | `/api/orders/:id` | Yes | One of my orders |
+**Syed Shaheer Ahmed**
 
-## How it works
+- Portfolio: [shaheer-portfolio-sage.vercel.app](https://shaheer-portfolio-sage.vercel.app)
+- GitHub: [@devshaheerx](https://github.com/devshaheerx)
+- LinkedIn: [syedshaheerahmeddev](https://linkedin.com/in/syedshaheerahmeddev)
 
-1. **Browsing.** The shop page calls `GET /api/products` with the current search, category and sort, and React renders a card for each one. The filters are kept in the address, so a search can be shared or refreshed.
-2. **Cart.** Items are stored in the browser's `localStorage`. React Context shares the cart, so the header badge updates whenever it changes.
-3. **Login.** The server hashes the password with bcrypt and returns a JWT. The browser saves it and sends it as `Authorization: Bearer <token>` on protected requests.
-4. **Placing an order.** The browser sends only product ids and quantities. The server loads the real prices from MongoDB, checks the stock, reduces it with a conditional update (so the last item cannot be sold twice), works out shipping and the total, and saves the order. If anything fails halfway, the reserved stock is put back.
-5. **Security basics.** Passwords are hashed, totals are never trusted from the browser, orders can only be read by their owner, request bodies are type-checked to block NoSQL injection, and React escapes all data before it is shown on a page.
-
-## Notes
-
-- Payments are a demo. "Card (demo)" does not collect or charge anything.
-- `npm run seed` first tries to pull fresh product data (including real photos) from the free [DummyJSON](https://dummyjson.com) API. If that request fails for any reason (no internet, antivirus/firewall blocking Node, a restrictive network), it automatically falls back to the offline catalogue bundled in `server/seed-data.json`. The offline catalogue uses generated placeholder graphics labelled with each product's name instead of real photos, since it doesn't depend on any external image service either.
+Built for the CodeAlpha Full Stack Development Internship.
